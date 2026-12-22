@@ -37,6 +37,6 @@ Append a query string to the page URL:
 
 ## Badges
 
-[![make.fun entry](https://img.shields.io/badge/make.fun-entry-8A2BE2?style=for-the-badge)](https://make.fun)
-[![make.fun no dependencies](https://img.shields.io/badge/make.fun-zero-deps-green?style=for-the-badge)](https://make.fun)
-[![make.fun offline first](https://img.shields.io/badge/make.fun-offline-blue?style=for-the-badge)](https://make.fun)
+![make.fun](https://make.fun/badge/best-escape-room-game-20261221-1600.svg)
+![rank](https://make.fun/badge/best-escape-room-game-20261221-1600/lukeyyyy1990-max/cartographers-vault-escape/rank.svg)
+![reward](https://make.fun/badge/best-escape-room-game-20261221-1600/lukeyyyy1990-max/cartographers-vault-escape/reward.svg)
